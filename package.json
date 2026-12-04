@@ -1,0 +1,19 @@
+{
+  "name": "hive-viz-demo",
+  "version": "1.0.0",
+  "description": "Interactive galaxy of a fictional ocean observatory",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/build-demo.mjs",
+    "generate": "node scripts/generate-graph.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "d3-force-3d": "3.0.6"
+  },
+  "devDependencies": {
+    "vite": "6.4.1"
+  },
+  "private": true
+}
