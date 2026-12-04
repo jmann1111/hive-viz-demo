@@ -2,6 +2,8 @@
 
 An interactive Three.js galaxy with 21 layouts, animated connection shaders and an audio-reactive light show. Its fictional ocean survey contains 300 notes and 1,236 links.
 
+[Open the live demo](https://jmann1111.github.io/hive-viz-demo/)
+
 ![The Lotus layout with the Plasma light effect](docs/lotus-plasma.png)
 
 Choose **Code → Download ZIP**, unzip it, and double-click **Hive Viz Demo.html** in Chrome, Edge or another browser with WebGL 2. The page contains the renderer and all 300 fictional notes from the Pelagic Observatory. It runs offline.
